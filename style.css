@@ -1,0 +1,204 @@
+body {
+    background-image: url(image/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 20px;
+    padding: 10px;
+}
+
+div.IdentitasDiri {
+    gap: 80px;
+    width: fit-content;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    justify-content: center;
+    display: flex;  
+    flex-wrap: wrap;
+}
+
+div.deretProfil {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    color: white;
+    padding: 20px;
+    gap: 20px;
+    justify-self: center;
+    margin-bottom: 50px;
+}
+
+div.line {
+    color : rgb(133, 155, 184);
+    border: solid 2px;
+    border-radius: 20px;
+}
+
+div.Profil img{
+    width: 260px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px; 
+    margin-bottom: 20px;
+    box-shadow: 1px 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+    color: white;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center; 
+}
+
+div.container1 {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 230px;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+div.container1 h1{
+    color : rgb(133, 155, 184);
+    margin-top: 0px;
+    font-size: 24px;
+}
+
+div.container1 h2{
+    color : rgb(133, 155, 184);
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+
+div.info {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    color: white;
+    padding: 30px;
+    gap: 80px;
+    width: fit-content;
+    margin: 0 auto;
+    margin-bottom: 45px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center; 
+    font-family: sans-serif;
+}
+
+div.container2 {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    width: 300px
+}
+
+div.container2 h1 {
+    color : rgb(133, 155, 184);
+    font-size: 45px;
+    letter-spacing: 2;
+    line-height: 40px;
+    text-align: center;
+}
+
+div.container2 ul {
+    color : rgb(133, 155, 184);
+    list-style-type: circle;
+}
+div.container3 {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+div.container3 h1 {
+    color : rgb(133, 155, 184);
+    font-size: 45px;
+    letter-spacing: 2;
+    line-height: 40px;
+    text-align: center;
+}
+
+div.container3 h2 {
+    color : rgb(133, 155, 184);
+    padding-top: 5px;
+}
+
+div.keahlian{
+    display: flex;
+    justify-self: center;
+}
+div.keahlian img{
+    width: 100px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 20px;
+}
+
+div.portofolio{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    color: white;
+    padding: 30px;
+    width: fit-content;
+    margin: 0 auto;
+    margin-bottom: 60px;
+    
+}
+
+div.portofolio h1{
+    justify-self: center;
+    font-size: 80px;
+    font-family: sans-serif;
+    color : rgb(133, 155, 184);
+    margin-bottom: 50px;
+}
+
+div.itemportofolio {
+    gap: 30px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center; 
+}
+
+div.img1 img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+div.img2 img {
+    width: 600px;
+    border-radius: 20px;
+}
+
+div.img3 img {
+    width: 358px;
+    border-radius: 20px;
+}
+
+p {
+    color : rgb(97, 119, 148);
+}
